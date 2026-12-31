@@ -1,0 +1,49 @@
+name: Something's broken
+description: Something on Streamer Slop doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for letting us know. Everybody can read this, so please leave out anything private, such as preview links or codes from your address bar.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where it happened. Filled in by the "Report an issue" link on the site.
+      placeholder: /some_streamer/some-game
+    validations:
+      required: true
+  - type: dropdown
+    id: about
+    attributes:
+      label: What it's about
+      options:
+        - The site
+        - A game in the browser
+        - A game I downloaded
+        - Making or publishing a game
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What you did, and what went wrong. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      description: Filled in by the link. Change it if it's wrong.
+      placeholder: Chrome on Windows, Safari on iPhone
+  - type: input
+    id: version
+    attributes:
+      label: Site version
+      description: Filled in by the link. Leave it as it is.

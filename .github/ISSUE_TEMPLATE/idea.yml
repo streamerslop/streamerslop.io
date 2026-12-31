@@ -1,0 +1,26 @@
+name: Idea
+description: Something Streamer Slop could do, or do better.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like Streamer Slop to do. Everybody can read this.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: Who it's for, and what it would make easier.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where on the site it fits, if anywhere.
+  - type: input
+    id: version
+    attributes:
+      label: Site version
+      description: Filled in by the link. Leave it as it is.
